@@ -1,0 +1,6 @@
+order_id,product,category,region,sales,revenue,date
+1,Laptop,Electronics,North,5,5000,2023-01-12
+2,Router,Networking,South,10,2000,2023-01-15
+3,Monitor,Electronics,East,7,3500,2023-02-03
+4,Keyboard,Accessories,West,20,1000,2023-02-07
+5,Printer,Electronics,North,3,4500,2023-02-12
